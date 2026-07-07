@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pkl
+*.csv
+*.csv.gz
+*.log
+download_status.json
+.DS_Store

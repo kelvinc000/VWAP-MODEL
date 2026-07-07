@@ -1,0 +1,7 @@
+pandas
+numpy
+pytz
+tqdm
+boto3
+scikit-learn
+massive
